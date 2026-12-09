@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF5722&width=435&lines=Applied+Information+Technology;Fullstack+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF5722&width=435&lines=Software+Developer" alt="Typing SVG" />
 
 I am a third-year **Applied Information Technology** student at the **Lodz University of Technology**.
 
